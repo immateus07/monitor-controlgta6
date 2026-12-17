@@ -28,16 +28,16 @@
     }
   },
   "_v5_offset": 312540868,
-  "_v5_hora": "2026-12-16 18",
+  "_v5_hora": "2026-12-16 23",
   "_v5_status": {
-    "hora": "2026-12-16T18:44:56.903275-03:00",
+    "hora": "2026-12-16T23:26:16.018937-03:00",
     "linhas": [
       "DualSense GTA VI Preto — buscas respondidas: 2/3",
       "KaBuM: Sem estoque | R$ 599.00 | duplicado ignorado",
-      "Amazon: HTTP 200; sem dados válidos (1102884 bytes)",
-      "PlayStation: HTTP 403"
+      "PlayStation: Sem estoque | preço não confirmado | fora do filtro ou sem preço confirmado",
+      "Amazon: HTTP 200; sem dados válidos (1095370 bytes)"
     ],
-    "total": 1
+    "total": 2
   },
   "_v4_resumo": "2026-12-16"
 }
